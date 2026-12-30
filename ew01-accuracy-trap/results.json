@@ -1,0 +1,22 @@
+{
+  "dataset": "PhysioNet EEGBCI motor imagery, left vs right fist, subjects 1-5, runs 4/8/12",
+  "n_trials": 225,
+  "n_windows": 2925,
+  "windows_per_trial": 13,
+  "features": "log variance per channel, 8-30 Hz, 1 s windows, 0.25 s step",
+  "chance": 0.5,
+  "lda": {
+    "random_window_split": 0.6396581196581196,
+    "split_by_trial": 0.5422222222222224,
+    "leave_one_subject_out": 0.5148717948717948,
+    "shuffled_labels_random_split": 0.6211965811965812,
+    "shuffled_labels_split_by_trial": 0.5347008547008547
+  },
+  "knn1": {
+    "random_window_split": 0.8899145299145299,
+    "split_by_trial": 0.48923076923076925,
+    "leave_one_subject_out": 0.5241025641025641,
+    "shuffled_labels_random_split": 0.8882051282051282,
+    "shuffled_labels_split_by_trial": 0.4591452991452992
+  }
+}

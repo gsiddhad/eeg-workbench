@@ -1,0 +1,5 @@
+# Versions used for the results in this repo (Python 3.13).
+mne==1.13.2
+scikit-learn==1.10.0
+numpy==2.5.3
+scipy==1.18.1
