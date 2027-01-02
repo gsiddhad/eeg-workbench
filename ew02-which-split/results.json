@@ -1,0 +1,37 @@
+{
+  "dataset": "PhysioNet EEGBCI motor imagery, left vs right fist, subjects 1-5, runs 4/8/12",
+  "pipeline": "8-30 Hz, 0.5-2.5 s after cue, CSP(4, log) + LDA",
+  "chance": 0.5,
+  "per_subject": {
+    "1": {
+      "within_run_mixed": 0.7777777777777778,
+      "leave_one_run_out": 0.6222222222222222
+    },
+    "2": {
+      "within_run_mixed": 0.8666666666666666,
+      "leave_one_run_out": 0.8444444444444444
+    },
+    "3": {
+      "within_run_mixed": 0.6444444444444445,
+      "leave_one_run_out": 0.4444444444444444
+    },
+    "4": {
+      "within_run_mixed": 0.5333333333333334,
+      "leave_one_run_out": 0.5111111111111111
+    },
+    "5": {
+      "within_run_mixed": 0.5777777777777778,
+      "leave_one_run_out": 0.5333333333333333
+    }
+  },
+  "mean_within_run_mixed": 0.6799999999999999,
+  "mean_leave_one_run_out": 0.5911111111111111,
+  "leave_one_subject_out_per_fold": {
+    "1": 0.4222222222222222,
+    "2": 0.5777777777777777,
+    "3": 0.5111111111111111,
+    "4": 0.5111111111111111,
+    "5": 0.5555555555555556
+  },
+  "mean_leave_one_subject_out": 0.5155555555555555
+}
